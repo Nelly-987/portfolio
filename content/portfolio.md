@@ -10,11 +10,11 @@
 
 *Celles que tu reconnais, pas celles que tu devrais avoir. La référence suffit, par ex. TELEDE-3, avec trois mots d'intitulé.*
 
-1. 
-2. 
-3. 
-4. 
-5. 
+1. TECTGEOD-3
+2. PHYSGLOB-2
+3. PETRMAGMAVA-2
+4. PALEON-2
+5. HISTVIESTRA-1
 
 ---
 
