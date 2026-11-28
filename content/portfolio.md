@@ -8,13 +8,13 @@
 
 ## 1. Cinq compétences que je reconnais avoir travaillées
 
-*Celles que tu reconnais, pas celles que tu devrais avoir. La référence suffit, par ex. TELEDE-3, avec trois mots d'intitulé.*
+*Celle reconnais, pas celles que tu devrais avoir. La référence suffit, par ex. TELEDE-3, avec trois mots d'intitulé.*
 
-1. TECTGEOD-3
-2. PHYSGLOB-2
-3. PETRMAGMAVA-2
-4. PALEON-2
-5. HISTVIESTRA-1
+1. TECTGEOD-1, Processus tectoniques et géodynamiques
+2. CAMPGEOLSTRU-2, Reconstitution d'histoire structurale / tectonique 
+3. CAMPPETRMAGM-2, Pétrologie magmatique et métamorphique avancée
+4. PALEON-2, Paléontologie 
+5. HISTVIESTRA-1, Histoire de la vie et stratigraphie 
 
 ---
 
